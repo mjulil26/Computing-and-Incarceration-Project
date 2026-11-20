@@ -8,8 +8,8 @@
 
 <body>
 
-<h2>SECTION NAME</h2>
-<p>FIRST SECTION</p>
+<h2><span style="text-decoration: line-through;">Incarcerated</span> People</h2>
+<p>The fist time I ever visited a jail was during the fall of 2026, to talk about career paths in the field of Computer Science and how accessible or inaccessible they are to formerly incarcerated people. I came into the jail expecting more or less to just yap about that for a bit and call it a day. Things were not nearly so dull as that. During my conversation with a man - let's call him Jakob - I was listing off the various career paths I'd researched when he asked me which one <i>I</i> intended to pursue. I replied that I wanted to get into software development; specifically, to design video games. From there, the conversation shifted to become possibly the realest moment I experienced that day: a simple chat about what games he played and what games I played. It was exactly the sort of conversation one might have after bumping into someone in any public place and having a casual chat. For a moment, that is exactly what it was, and the later realization of the elephant in the room - being, in this case, the room itself - that gave me new insight into humanization. Though Jakob and I had lived different lives, come from different backgrounds, we were able to find common ground in a 10-minute dialogue. A truly human connection, I'd like to think.</p>
 <br>
 <h2>SECTION NAME</h2>
 <p>SECOND SECTION</p>
@@ -20,8 +20,10 @@
 <h2>SECTION NAME</h2>
 <p>FOURTH SECTION</p>
 <br>
-<h2>SECTION NAME</h2>
-<p>FIFTH SECTION</p>
+<h2>For Those Interested in Social Justice...</h2>
+<img src="https://s.hdnux.com/photos/01/24/75/66/22273471/7/ratio3x2_1920.jpg" alt="Stowe Center for Lit Activism Image">
+<p><small>Image source: Stowe Center for Literary Activism</small></p>
+<p>The (Harriet Beecher) Stowe Center for Literary Activism is a nonprofit museum, research, and community center located in Hartford, Connecticut that uses the life and works of Harriet Beecher Stowe as a jumping-off point to discuss racial/social justice in a present-day context. Guests participate in dialogue-driven tours where they can share their own thoughts and experiences. The Center also possesses a sizable archive, and the staff's findings within it may just be brought to light during a tour or one of the many events the Stowe Center hosts. For more information, check out <a href="URL">https://stowecenter.org/</a>.</p>
 <br>
 <h4>BIBLIOGRAPHY</h4>
 <p>look sources</p>
