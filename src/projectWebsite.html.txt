@@ -2,13 +2,29 @@
 <html>
 
 <head>
-<title>Testing for Now</title>
+<title>Musings on Computing and Incarceration</title>
+<h6>Julian Long</h6>
 </head>
 
 <body>
 
-<h1>Is this working?</h1>
-<p>If you can read this in browser, that means it is and I now know how to use HTML. Yay!</p>
+<h2>SECTION NAME</h2>
+<p>FIRST SECTION</p>
+<br>
+<h2>SECTION NAME</h2>
+<p>SECOND SECTION</p>
+<br>
+<h2>SECTION NAME</h2>
+<p>THIRD SECTION</p>
+<br>
+<h2>SECTION NAME</h2>
+<p>FOURTH SECTION</p>
+<br>
+<h2>SECTION NAME</h2>
+<p>FIFTH SECTION</p>
+<br>
+<h4>BIBLIOGRAPHY</h4>
+<p>look sources</p>
 
 </body>
 </html>
